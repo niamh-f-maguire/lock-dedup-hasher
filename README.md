@@ -1,0 +1,1 @@
+Walks package lock files matched by a directory glob, hashes duplicates with UTC timestamps only, and emits a unified diff.
